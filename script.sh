@@ -1,2 +1,3 @@
-#!bin/bash
-echo "hello"
+#!/bin/bash
+echo "Hello from Jenkins pipeline"
+date
